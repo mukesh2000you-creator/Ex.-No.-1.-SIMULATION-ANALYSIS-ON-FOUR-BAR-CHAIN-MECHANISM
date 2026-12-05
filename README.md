@@ -32,7 +32,8 @@
 
 ## Output:
 
-<img width="1103" height="335" alt="Screenshot 2026-12-05 102954" src="https://github.com/user-attachments/assets/cf4fa264-8d77-404e-b3ee-5b1cf830f3ae" />
+<img width="1005" height="790" alt="Screenshot 2026-12-05 102954" src="https://github.com/user-attachments/assets/67acfa13-2de0-4a62-a527-4a129d154c5b" />
+
 
 
 ### Name:Mukesh Manohar
